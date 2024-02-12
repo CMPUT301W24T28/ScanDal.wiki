@@ -30,3 +30,16 @@ Ask questions about user stories on discussion board
 We will cover Rocky's workload for project 2.
 
 Monday Meeting -- Discuss Project 2 13-02-2024
+**We have decided to cover Rocky's work load for project 2. His name is omitted from this section, but he is definitely still in this group.
+Tickets are assigned as follows:
+
+Pratha & Dhruvil
+* Organizers role
+
+Harrison
+* Admin role
+
+Sharon & Ethan
+* User role
+
+
