@@ -1,5 +1,12 @@
-# **Welcome to the ScanDal wiki!**
-# **Project Part 2**
+# Welcome to the ScanDal wiki!
+
+# Team Members
+* sharon2d24911: Sharon Wong
+* RockyB29: Rocky Chen
+* hkpeebles: Harrison Peebles
+* ethandt24: Ethan Towsley
+
+# Project Part 2
 * [Product Backlog](https://github.com/CMPUT301W24T28/ScanDal/issues)
 * [User Interface Mockups](https://github.com/CMPUT301W24T28/ScanDal/wiki/User-Interface-Mockups)
 * [Storyboard Sequences](https://github.com/CMPUT301W24T28/ScanDal/wiki/Storyboard-Sequences)
