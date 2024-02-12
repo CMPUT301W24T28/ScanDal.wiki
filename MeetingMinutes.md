@@ -1,0 +1,32 @@
+Welcome to the ScanDal MeetingMinutes!!
+
+01-02-2024
+
+mandatory participation for all labs.
+gitwiki to upload minute notes.
+project manager is TA.
+prof is the client.
+must record all meetings.
+Commit all the time and never merge to main directly.
+mulitple eyes must see pull requests before commit.
+He can only answer what we ask.
+All group members will submit a name, and we will vote on what we think is best. (No voting for yourself!!)
+Communication will be on discord server. TA has access, but muted us. 
+
+
+08-02-2024
+
+Look up github issues -- issues refer to a feature that must be implemented.
+Story points -- Time estimate on how long it may take to implement feature - In hours
+risk levels -- low, medium high: based on how integral a feature is to the build of the app.
+story board -- A visual representation of what the app will look like. Tools can be found on github to assist. Every page needs one, as well as an accompanying description.
+Tickets -- features to be implemented. Can be assigned to members.
+3 different kinds of users to account for in the app. 
+Each ticket needs 2 tags: story points & risk level
+Need a halfway checkpoint tag: prioritize high risk items
+Follow github rules
+Make a storyboard -- figma or draw.io is a good tool for it
+Ask questions about user stories on discussion board  
+We will cover Rocky's workload for project 2.
+
+Monday Meeting -- Discuss Project 2 13-02-2024
