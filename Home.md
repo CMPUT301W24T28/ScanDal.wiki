@@ -5,6 +5,8 @@
 * RockyB29: Rocky Chen
 * hkpeebles: Harrison Peebles
 * ethandt24: Ethan Towsley
+* dhruveeel: Dhruvil Hanishkumar Patel
+* Pathu-24: Pratham Prajapati
 
 # Project Part 2
 * [Product Backlog](https://github.com/CMPUT301W24T28/ScanDal/issues)
