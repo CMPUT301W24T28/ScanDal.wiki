@@ -1,5 +1,5 @@
-### **Welcome to the ScanDal wiki!**
-### **Project 2**
+# **Welcome to the ScanDal wiki!**
+# **Project Part 2**
 * [Product Backlog](https://github.com/CMPUT301W24T28/ScanDal/issues)
 * [User Interface Mockups](https://github.com/CMPUT301W24T28/ScanDal/wiki/User-Interface-Mockups)
 * [Storyboard Sequences](https://github.com/CMPUT301W24T28/ScanDal/wiki/Storyboard-Sequences)
