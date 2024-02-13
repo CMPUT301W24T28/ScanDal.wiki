@@ -1,4 +1,4 @@
-| First Header  | Second Header |
+| Responsibility | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
