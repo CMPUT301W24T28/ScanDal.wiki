@@ -1,4 +1,5 @@
+# QRCodeScanner
 | Responsibility | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Scan qrCode and process it to return the QrCode  | QrCode  |
+|   | Scan Button |
