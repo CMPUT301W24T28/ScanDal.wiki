@@ -5,9 +5,3 @@
 |   | Scan Button |
 
 
-|            Events             |
-| ------------- | ------------- |
-| Responsibility | Collaborators |
-| ------------- | ------------- |
-| To manage and deal with events|   |
-|   | Content Cell  |
