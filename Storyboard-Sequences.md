@@ -1,1 +1,1 @@
-pic
+![](https://www.figma.com/file/U01Nk5z6XMulsgsegKEDPq/Group-Proj-StoryBoard?type=design&node-id=17-10&mode=design&t=fsD9WOiWwl78bpzy-0)pic
