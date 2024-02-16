@@ -70,4 +70,4 @@
 # Images
 | Responsibility | Collaborators |
 | ------------- | ------------- |
-| Manage Images | Profile |
+| Store images' data | Profile |
