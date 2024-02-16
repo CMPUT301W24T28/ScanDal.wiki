@@ -73,8 +73,8 @@ Define risk levels
 16-02-2024 Attendance: Everyone
 Made final changes before Project 2 Deadline
 
-Contributors:
-Story Board - Rocky, Harrison, Pratham
+Contributors: \n
+Story Board - Rocky, Harrison, Pratham \n
 Mockups - Dhruvil, Harrison, Pratham
 Product Backlog - Harrison, Sharron, Ethan, Dhruvil
 Object-Oriented Analysis - Ethan, Pratham, Harrison, Dhruvil
