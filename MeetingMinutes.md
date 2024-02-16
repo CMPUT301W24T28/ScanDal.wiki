@@ -1,6 +1,6 @@
 Welcome to the ScanDal MeetingMinutes!!
 
-01-02-2024
+01-02-2024 Attendance: Everyone
 
 mandatory participation for all labs.
 gitwiki to upload minute notes.
@@ -14,7 +14,7 @@ All group members will submit a name, and we will vote on what we think is best.
 Communication will be on discord server. TA has access, but muted us. 
 
 
-08-02-2024
+08-02-2024 Attendance: Sharron, Harrison, Dhruvil, Pratham, Ethan
 
 Look up github issues -- issues refer to a feature that must be implemented.
 Story points -- Time estimate on how long it may take to implement feature - In hours
@@ -44,7 +44,7 @@ Sharon & Ethan
 
 
 
-15-02-2024
+15-02-2024 Attendance: Harrison, Dhruvil, Sharron, Ethan
 
 We presented our work for Project 2 and TA suggested following changes:
 
@@ -68,3 +68,17 @@ Verify that all CRCs are present
 Project Part 2 in wiki
 Define story points somewhere 
 Define risk levels
+
+
+16-02-2024 Attendance: Everyone
+Made final changes before Project 2 Deadline
+
+Contributors:
+Story Board - Rocky, Harrison, Pratham
+Mockups - Dhruvil, Harrison, Pratham
+Product Backlog - Harrison, Sharron, Ethan, Dhruvil
+Object-Oriented Analysis - Ethan, Pratham, Harrison, Dhruvil
+CRC Cards - Ethan, Sharron, Harrison
+Secret Helper: ChatGPT
+
+Workload was divided evenly, and everybody did as they said. Great success!!
