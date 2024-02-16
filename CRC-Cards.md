@@ -30,16 +30,29 @@
 | ------------- | ------------- |
 | To manage and deal with the required event actions| User  |
 | Keeps track of attendees, and keeps a QrCode | QrCode |
-| Keeps track of alerts| Alert |
+| Keeps track of alerts| Notification |
 
-# Alert 
+# Notification
 | Responsibility | Collaborators |
 | ------------- | ------------- |
-| To notify the user of milestones for their event.| User  |
+| Notify organizers for important milestones | Organizer  |
 | To notify the user of alerts from their event organizer| |
 
-# User
+# Attendee
 | Responsibility | Collaborators |
 | ------------- | ------------- |
-| Keeps track of a user's events.| Event|
-| Keeps track of various user details and their token| Token |
+| Edit Profile| Profile |
+| Scan QRCode | QRCodeScanner |
+| Register for event | Event |
+
+# Profile
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Store attendees' information| Attendee |
+| Upload/Delete profile picture | Images |
+| Set attendees' profile picture as the generated profile picture | PictureGenerator |
+
+# PictureGenerator
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Generate profile picture from profile name| Profile |
