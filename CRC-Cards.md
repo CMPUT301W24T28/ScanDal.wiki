@@ -38,10 +38,10 @@
 # EventList
 | Responsibility | Collaborators |
 | ------------- | ------------- |
-| Keeps track of Events | |
-| Adds new events to firebase | Event |
-| Searches for Event using QrCode |  |
-| Delete event from firebase |  |
+| Keep track of Events |Event |
+| Add new events to firebase | Event |
+| Search for Event using QrCode | Event |
+| Delete event from firebase |Event  |
 
 
 # AttendeeDict
