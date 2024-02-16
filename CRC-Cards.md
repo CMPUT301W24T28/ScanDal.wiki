@@ -54,3 +54,20 @@
 | ------------- | ------------- |
 | Keeps track of a user's events.| Event|
 | Keeps track of various user details and their token| Token |
+
+# Profile
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Store attendees' information| User |
+| Upload/Delete profile picture | Images |
+| Set attendees' profile picture as the generated profile picture | PictureGenerator |
+
+# PictureGenerator
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Generate profile picture from profile name| Profile |
+
+# Images
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Manage Images | Profile |
