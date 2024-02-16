@@ -72,7 +72,8 @@ Define risk levels
 
 
 16-02-2024 Attendance: Everyone  
-Made final changes before Project 2 Deadline
+Made final changes before Project 2 Deadline  
+
 Contributors: 
 * Story Board - Rocky, Harrison, Pratham 
 * Mockups - Dhruvil, Harrison, Pratham
