@@ -43,3 +43,28 @@ Sharon & Ethan
 * User role
 
 
+
+15-02-2024
+
+We presented our work for Project 2 and TA suggested following changes:
+
+Do not use AI for storyboard, use figma.
+Have more defined descriptions for relationships between stories on storyboard "Clicking on 'Users' button"
+Do not combine lines when linking stories
+
+Implement Mockup with descriptions for each page
+
+Add user stories to projects
+Each story needs story points, risk level, halfway check
+
+Create Backlog
+Sort issues by "To do", "In progress" .. etc
+Also add a "Tested" to backlog
+
+CRC cards
+Add proper comments
+Verify that all CRCs are present
+
+Project Part 2 in wiki
+Define story points somewhere 
+Define risk levels
