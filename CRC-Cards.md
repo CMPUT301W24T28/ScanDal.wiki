@@ -103,8 +103,9 @@
 | Hold URL to all images present in the app | Profile, Event |
 
 
-#LocationTracker:
+#LocationTracker
 | Responsibility | Collaborators |
+| ------------- | ------------- |
 | Track the location of user | Event, User |
 | Display map of user check-ins for organizers | Event, User |
 | Provide geolocation tracking for event verification | Event, User |
