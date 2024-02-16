@@ -30,7 +30,7 @@
 | Keeps a dictionary of users who have already signed into event, and how many times they have signed in, tracks realtime attendance | UserList |
 | Store event poster to provide visual information to attendees | Images |
 | Signs in a user who was scanned QrCode| Tokens |
-| Shares QrCode image with other apps | ??? |
+| Shares the generated QR code image to other apps | QRCodeGenerator |
 | Gets user location and displays on a map | UserMap |
 | Gets all current attendees location on a map | UserMap, UserList |
 | Keeps track of alerts| Alert |
