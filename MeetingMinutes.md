@@ -33,7 +33,7 @@ Monday Meeting -- Discuss Project 2 13-02-2024
 **We have decided to cover Rocky's work load for project 2. His name is omitted from this section, but he is definitely still in this group.
 Tickets are assigned as follows:
 
-Pratha & Dhruvil
+Pratham & Dhruvil
 * Organizers role
 
 Harrison
