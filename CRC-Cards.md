@@ -103,7 +103,7 @@
 | Hold URL to all images present in the app | Profile, Event |
 
 
-#LocationTracker
+# LocationTracker
 | Responsibility | Collaborators |
 | ------------- | ------------- |
 | Track the location of user | Event, User |
