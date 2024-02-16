@@ -1,1 +1,1 @@
-Link to figma board https://www.figma.com/file/U01Nk5z6XMulsgsegKEDPq/Group-Proj-StoryBoard?type=design&node-id=0-1&mode=design&t=fsD9WOiWwl78bpzy-0
+Link to figma board https://www.figma.com/file/U01Nk5z6XMulsgsegKEDPq/Group-Proj-StoryBoard?type=design&node-id=0%3A1&mode=design&t=fsD9WOiWwl78bpzy-1
