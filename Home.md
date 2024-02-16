@@ -1,12 +1,14 @@
 # Welcome to the ScanDal wiki!
 
 # Team Members
-* sharon2d24911: Sharon Wong
-* RockyB29: Rocky Chen
-* hkpeebles: Harrison Peebles
-* ethandt24: Ethan Towsley
-* dhruveeel: Dhruvil Hanishkumar Patel
-* Pathu-24: Pratham Prajapati
+| Name | GitHub | CCID |
+| ------------- | ------------- |
+|Sharon Wong | sharon2d24911 | ngayin1 |
+| Rocky Chen | RockyB29 | minghe1 |
+| Harrison Peebles | hkpeebles | hpeebles |
+| Ethan Towsley | ethandt24 | etowsley |
+| Dhruvil Hanishkumar Patel | dhruveeel | dhruvilh |
+| Pratham Prajapati | Pathu-24 | prathams
 
 # Project Part 2
 * [Product Backlog](https://github.com/CMPUT301W24T28/ScanDal/issues)
