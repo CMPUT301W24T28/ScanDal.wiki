@@ -38,8 +38,6 @@
 # EventUserList
 | Responsibility | Collaborators |
 | ------------- | ------------- |
-| Generates a unique QR code for the event | QrCodeGenerator  |
-| If desired, reads and stores an existing QrCode to use for event | QrCodeScanner |
 | Keeps a list of users who have already signed into event | User |
 | Keeps track of alerts| Alert |
 
