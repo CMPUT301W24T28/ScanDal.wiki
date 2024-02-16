@@ -24,23 +24,22 @@
 | ------------- | ------------- |
 | Stores QrCode for event sign in | |
 | Stores QrCode for event promotion | |
-| Generates a unique QR code | QrCodeGenerator |
+| Store the generated unique QR code | QrCodeGenerator |
 | If desired, reads and stores an existing QrCode | QrCodeScanner |
 | Keeps a dictionary of users who have already signed into event, and how many times they have signed in, tracks realtime attendance | UserList |
-| Can import image to associate with event | ???|
-| Signs in a user who was scanned QrCode| |
+| Can import image to associate with event | Images |
+| Signs in a user who was scanned QrCode| Tokens |
 | Shares QrCode image with other apps | ??? |
 | Gets user location and displays on a map | UserMap |
 | Gets all current attendees location on a map | UserMap, UserList |
-|  | |
 | Keeps track of alerts| Alert |
 
 # EventUserList
 | Responsibility | Collaborators |
 | ------------- | ------------- |
 | Generates a unique QR code for the event | QrCodeGenerator  |
-| If desired, reads and stores an existing QrCode to use for event | QrCodeScanner, QrCode? |
-| Keeps a list of users who have already signed into event | User, QrCode? |
+| If desired, reads and stores an existing QrCode to use for event | QrCodeScanner |
+| Keeps a list of users who have already signed into event | User |
 | Keeps track of alerts| Alert |
 
 # Alert 
@@ -53,7 +52,7 @@
 | Responsibility | Collaborators |
 | ------------- | ------------- |
 | Keeps track of a user's events.| Event|
-| Keeps track of various user details and their token| Token |
+| Keeps track of various user details and their tokens| Tokens |
 
 # Profile
 | Responsibility | Collaborators |
