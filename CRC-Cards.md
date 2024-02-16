@@ -44,6 +44,7 @@
 | Edit Profile| Profile |
 | Scan QRCode | QRCodeScanner |
 | Register for event | Event |
+| Recieve notification from organizer | Notification |
 
 # Profile
 | Responsibility | Collaborators |
