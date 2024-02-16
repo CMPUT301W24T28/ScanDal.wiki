@@ -7,7 +7,8 @@
 # QRCodeGenerator
 | Responsibility | Collaborators |
 | ------------- | ------------- |
-| Generate unique QR codes for events  | QrCode  |
+| Generate unique QR codes for events  | Event  |
+| Generate a unique promotion QR code that links to the event description and event poster | Event |
 
 # Settings
 | Responsibility | Collaborators |
