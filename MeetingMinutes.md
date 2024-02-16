@@ -67,19 +67,18 @@ Verify that all CRCs are present
 
 Project Part 2 in wiki
 Define story points somewhere 
-Define risk levels
+Define risk levels  
+
 
 
 16-02-2024 Attendance: Everyone  
-
 Made final changes before Project 2 Deadline
-
 Contributors: 
 * Story Board - Rocky, Harrison, Pratham 
 * Mockups - Dhruvil, Harrison, Pratham
 * Product Backlog - Harrison, Sharron, Ethan, Dhruvil
 * Object-Oriented Analysis - Ethan, Pratham, Harrison, Dhruvil
 * CRC Cards - Ethan, Sharron, Harrison
-* Secret Helper: ChatGPT
+* Secret Helper: ChatGPT  
 
 Workload was divided evenly, and everybody did as they said. Great success!!
