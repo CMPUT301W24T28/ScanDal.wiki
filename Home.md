@@ -2,7 +2,7 @@
 
 # Team Members
 | Name | GitHub | CCID |
-| ------------- | ------------- |
+| ------------- | ------------- | ------------- |
 |Sharon Wong | sharon2d24911 | ngayin1 |
 | Rocky Chen | RockyB29 | minghe1 |
 | Harrison Peebles | hkpeebles | hpeebles |
