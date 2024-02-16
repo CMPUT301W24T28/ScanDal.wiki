@@ -70,7 +70,8 @@ Define story points somewhere
 Define risk levels
 
 
-16-02-2024 Attendance: Everyone
+16-02-2024 Attendance: Everyone  
+
 Made final changes before Project 2 Deadline
 
 Contributors: 
