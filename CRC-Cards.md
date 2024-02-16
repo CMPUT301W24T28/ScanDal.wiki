@@ -51,7 +51,7 @@
 | Increments how many times a User has signed in to an event | Event |
 | Adds Users who have signed into event for the first time onto firebase and dictionary | Event |
 | Deletes Users from Event in dict and on firebase | User, Event |
-| Takes count of current attendees | |
+| Takes count of current attendees |User |
 
 
 # Alert 
