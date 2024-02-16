@@ -1,7 +1,7 @@
 # QRCodeScanner
 | Responsibility | Collaborators |
 | ------------- | ------------- |
-| Scan qrCode and return the processed QrCode  | QrCode  |
+| Scan qrCode and return the processed QrCode  | Event |
 | Ask permission to access the camera||
 
 # QRCodeGenerator
@@ -23,12 +23,12 @@
 # Event
 | Responsibility | Collaborators |
 | ------------- | ------------- |
-| Stores QrCode for event sign in | |
-| Stores QrCode for event promotion | |
+| Store QrCode for event sign in |QRCodeScanner |
+| Store QrCode for event promotion | QRCodeScanner |
 | Store the generated unique QR code | QrCodeGenerator |
 | If desired, reads and stores an existing QrCode | QrCodeScanner |
 | Keeps a dictionary of users who have already signed into event, and how many times they have signed in, tracks realtime attendance | UserList |
-| Can import image to associate with event | Images |
+| Store event poster to provide visual information to attendees | Images |
 | Signs in a user who was scanned QrCode| Tokens |
 | Shares QrCode image with other apps | ??? |
 | Gets user location and displays on a map | UserMap |
@@ -70,4 +70,4 @@
 # Images
 | Responsibility | Collaborators |
 | ------------- | ------------- |
-| Store images' data | Profile |
+| Hold URL to all images present in the app | Profile, Event |
