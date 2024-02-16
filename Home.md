@@ -14,4 +14,5 @@
 * [Storyboard Sequences](https://github.com/CMPUT301W24T28/ScanDal/wiki/Storyboard-Sequences)
 * [CRC Cards](https://github.com/CMPUT301W24T28/ScanDal/wiki/CRC-Cards)
 * [Tool Use](https://github.com/CMPUT301W24T28/ScanDal/wiki/Tool-use)
+* [Risk level and Story points](https://github.com/CMPUT301W24T28/ScanDal/wiki/Risk-level-and-Story-point)
 
