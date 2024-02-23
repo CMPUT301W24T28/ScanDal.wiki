@@ -33,6 +33,7 @@
 | Gets user location and displays on a map | UserMap |
 | Gets all current attendees location on a map | UserMap, AttendeeDict |
 | Keeps track of alerts | Alert |
+| Set the number of attendees that can sign up for an event | User(organizer) |
 
 
 # EventList
@@ -79,8 +80,10 @@
 | View the list of attendees who have checked in to event and how many times they have checked in(organizer) | AttendeeDict |
 | Remove Profiles, Events, and Images(admin) | Profile, Event, Images |
 | Browse Profiles, Events, and Images(admin) | Profile, Event, Images |
-
-
+| Keep track of who is signed up to attend event(organizer) | Event|
+| Sign up to attend an event from the event details(attendee) | Event |
+| Browse event posters/event details of other events(attendee) | Event |
+| Keep track of the events an attendee signed up for currently and in the future | Event |
 
 
 # Profile
