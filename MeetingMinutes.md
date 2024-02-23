@@ -82,4 +82,33 @@ Contributors:
 * CRC Cards - Ethan, Sharron, Harrison
 * Secret Helper: ChatGPT  
 
-Workload was divided evenly, and everybody did as they said. Great success!!
+Workload was divided evenly, and everybody did as they said. Great success!!  
+
+
+22/02/2024 
+Attendance: Rocky, Ethan, Harrison, Sharron, Dhruvil 
+
+Met on zoom during reading week. 
+
+Questions for TA:  
+* Will marks be taken off for project 3 if we miss some halfway checkpoints
+* What specifically are sprints? Is it just the process of assigning issues to team members, or does it have its own tool or document?
+* Do any issues have to be completed before our next lab session? Or will nothing be marked until March 8th? For example, a sprint is required for intermediate weeks. If not provided, will you deduct marks?
+* If we make changes to GitHub since project 2, will you still mark what we committed before the deadline?
+
+We discussed:  
+
+1. Update storyboard, backlog, mockup with changes required for project 3 
+* Sharron and Ethan update CRC cards
+* Dhruvil and Harrison update mockups
+* Rocky updates storyboard
+* Pratham updates backlog and provides extra support where needed.  
+Aim to finish by Saturday, Feb 24th.
+
+2. Make a rough UML diagram based off the updated CRC cards. Harrison, Rocky, Dhruvil, Pratham will work on UML. Ethan and Sharron will focus on implementing changes for part 3 to the UML diagram.
+
+3. Assign classes to team members and begin Java code. Update backlog and UML as we go.
+
+4. Make sprint and assign issues to members based off user stories.
+
+
