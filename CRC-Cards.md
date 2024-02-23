@@ -28,12 +28,17 @@
 | Keeps count of current attendees | AttendeeDict |
 | Signs in user that has scanned QrCode | User(attendee), AttendeeDict |
 | Keeps a dictionary of users who have already signed into event, and how many times they have signed in, tracks realtime attendance | AttendeeDict |
-| Store event poster to provide visual information to attendees | Images, User(organizer) |
-| Store event description | User(organizer) |
 | Gets user location and displays on a map | UserMap |
 | Gets all current attendees location on a map | UserMap, AttendeeDict |
 | Keeps track of alerts | Alert |
-| Set the number of attendees that can sign up for an event | User(organizer) |
+| Store the number of attendees that can sign up for an event | User(organizer) |
+
+# EventDetails
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Store event description |User(organizer), Event |
+| Store event poster to provide visual information to attendees | Images, User(organizer),Event |
+| Allow update for the event description and poster | User(organizer) |
 
 
 # EventList
@@ -81,9 +86,10 @@
 | Remove Profiles, Events, and Images(admin) | Profile, Event, Images |
 | Browse Profiles, Events, and Images(admin) | Profile, Event, Images |
 | Keep track of who is signed up to attend event(organizer) | Event|
-| Sign up to attend an event from the event details(attendee) | Event |
-| Browse event posters/event details of other events(attendee) | Event, Images |
+| Sign up to attend an event from the event details(attendee) | Event, EventDetails |
+| Browse event posters/event details of other events(attendee) | Event, EventDetails, Images |
 | Keep track of the events an attendee signed up for currently and in the future | Event |
+| Set the number of attendees that can sign up for an event | Event |
 
 
 # Profile
