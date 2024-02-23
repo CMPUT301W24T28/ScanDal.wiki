@@ -99,7 +99,7 @@ Questions for TA:
 
 We created the following outline for completing project 3:    
 
-1. Update storyboard, backlog, mockup with changes required for project 3 
+1. Update storyboard, backlog, mockup, CRC cards with changes required for project 3 
 * Sharron and Ethan update CRC cards
 * Dhruvil and Harrison update mockups
 * Rocky updates storyboard
