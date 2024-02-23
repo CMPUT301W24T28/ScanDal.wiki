@@ -82,7 +82,7 @@
 | Browse Profiles, Events, and Images(admin) | Profile, Event, Images |
 | Keep track of who is signed up to attend event(organizer) | Event|
 | Sign up to attend an event from the event details(attendee) | Event |
-| Browse event posters/event details of other events(attendee) | Event |
+| Browse event posters/event details of other events(attendee) | Event, Images |
 | Keep track of the events an attendee signed up for currently and in the future | Event |
 
 
