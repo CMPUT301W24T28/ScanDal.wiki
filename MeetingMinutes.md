@@ -94,10 +94,10 @@ Met on zoom during reading week.
 Questions for TA:  
 * Will marks be taken off for project 3 if we miss some halfway checkpoints
 * What specifically are sprints? Is it just the process of assigning issues to team members, or does it have its own tool or document?
-* Do any issues have to be completed before our next lab session? Or will nothing be marked until March 8th? For example, a sprint is required for intermediate weeks. If not provided, will you deduct marks?
-* If we make changes to GitHub since project 2, will you still mark what we committed before the deadline?
+* Does anything have to be completed before our next lab session? Or will nothing be marked until March 8th? For example, a sprint is required for intermediate weeks. If not provided, will you deduct marks?
+* If we make changes to GitHub after project 2, will you still mark what we committed before the project 2 deadline?
 
-We discussed:  
+We created the following outline for completing project 3:    
 
 1. Update storyboard, backlog, mockup with changes required for project 3 
 * Sharron and Ethan update CRC cards
