@@ -143,7 +143,7 @@ Team Member Responsibilities:
  
 Ethan:  
 * Revamp CRC cards
-* Tokens 
+* Tokens (Generate serial number)
 * Alerts  
 
 Rocky:  
