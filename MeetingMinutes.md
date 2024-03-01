@@ -140,24 +140,30 @@ Moving Forward:
 * Don't accept your own pull request  
 
 Team Member Responsibilities:  
+ 
 Ethan:  
 * Revamp CRC cards
 * Tokens 
-* Alerts
+* Alerts  
+
 Rocky:  
 * Updating storyboards
 * Event
-* EventList
+* EventList  
+
 Sharron:  
 * Revamp CRC cards
-* Profile
+* Profile  
+
 Dhruvil:  
 * User
-* AttendeeDict
+* AttendeeDict  
+
 Pratham:  
 * Update backlogs
 * User
-* AttendeeDict
+* AttendeeDict  
+
 Harrison:  
 * QRCode (Merge Classes)
 
