@@ -66,7 +66,7 @@
 # Alert
 | Responsibility | Collaborators |
 | ------------- | ------------- |
-| Notify the organizer of milestones for their event | |
+| Notify the organizer of milestones for their event | User(organizer) |
 | Notify the attendees of alerts from their event organizer| User(attendee), AttendeeList |
 
 # User
