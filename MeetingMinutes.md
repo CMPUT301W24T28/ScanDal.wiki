@@ -123,8 +123,8 @@ TA Advice:
 3. Make it look pretty, as accurate as possible  
 4. Arrows are hard to follow
 5. Storyboard should go from top left to bottom right (like a book)  
-6. Update CRC cards and rework relationships. If a class calls a method belonging to another class, it does not count as a responsibility in both classes. Delete EventDetails class. Merge QRCode classes. Use API for maps. Use API for image generator
-7. Update image class (Is it necessary? Should it store multiple images? Do we use URLs? Probably best to use strings)
+* Update CRC cards and rework relationships. If a class calls a method belonging to another class, it does not count as a responsibility in both classes. Delete EventDetails class. Merge QRCode classes. Use API for maps. Use API for image generator
+* Update image class (Is it necessary? Should it store multiple images? Do we use URLs? Probably best to use strings)
 
 Start coding ASAP
 
