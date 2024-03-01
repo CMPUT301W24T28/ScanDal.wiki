@@ -136,4 +136,6 @@ Moving Forward:
 * USE APIs!!!!! (Remember to reference API use on github and comment when you use them)
 * Write base case classes first (classes that will be used by multiple user stories)
 * Always push your code to cloud, even if unfinished. Just not to main
+* Each member should specialize in a view areas
+* Don't accept your own pull request
 
