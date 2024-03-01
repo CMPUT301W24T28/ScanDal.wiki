@@ -137,5 +137,28 @@ Moving Forward:
 * Write base case classes first (classes that will be used by multiple user stories)
 * Always push your code to cloud, even if unfinished. Just not to main
 * Each member should specialize in a view areas
-* Don't accept your own pull request
+* Don't accept your own pull request  
+
+Team Member Responsibilities:  
+Ethan:  
+* Revamp CRC cards
+* Tokens 
+* Alerts
+Rocky:  
+* Updating storyboards
+* Event
+* EventList
+Sharron:  
+* Revamp CRC cards
+* Profile
+Dhruvil:  
+* User
+* AttendeeDict
+Pratham:  
+* Update backlogs
+* User
+* AttendeeDict
+Harrison:  
+* QRCode (Merge Classes)
+
 
