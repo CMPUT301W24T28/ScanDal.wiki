@@ -140,31 +140,37 @@ Moving Forward:
 * Don't accept your own pull request  
 
 Team Member Responsibilities:  
- 
+
 Ethan:  
-* Revamp CRC cards
-* Tokens (Generate serial number)
-* Alerts  
+* Revamp CRC cards (Get rid of tokens class)
+* MainActivity
+* Tokens
 
 Rocky:  
 * Updating storyboards
 * Event
 * EventList  
+* XML layout
 
 Sharron:  
 * Revamp CRC cards
 * Profile  
+* MainActivity
+* XML Layout
 
 Dhruvil:  
 * User
 * AttendeeDict  
+* Firebase
 
 Pratham:  
 * Update backlogs
 * User
-* AttendeeDict  
+* AttendeeDict 
+* Firebase 
 
 Harrison:  
 * QRCode (Merge Classes)
+* XML layout
 
 
