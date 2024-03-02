@@ -18,9 +18,9 @@
 # Event
 | Responsibility | Collaborators |
 | ------------- | ------------- |
-| Store QrCode for event sign-in | |
-| Store QrCode for event promotion | |
-| Store the unique sign-in QR code | |
+| Store QrCode for event sign-in |QRCode |
+| Store QrCode for event promotion |QRCode |
+| Store the unique sign-in QR code | QRCode|
 | Use API to track attendee's location | AttendeeList |
 | Adds itself to EventList and firebase | EventList |
 | Keeps count of current attendees | AttendeeDict |
@@ -41,7 +41,7 @@
 | ------------- | ------------- |
 | Keep database of Events |  |
 | Add new events to firebase | Event |
-| Search for Event using QrCode | |
+| Search for Event using QrCode | QRCode|
 | Delete event from firebase | Event |
 | Display details of all events for user | |
 
@@ -56,10 +56,10 @@
 # AttendeeDict
 | Responsibility | Collaborators |
 | ------------- | ------------- |
-| Keeps a dict of attendees who are signed into event | |
+| Keeps a dict of attendees who are signed into event |User(Attendee) |
 | Increments how many times a User has signed into an event | |
 | Adds Users who have signed into event for the first time onto firebase and dictionary | |
-| Deletes Users from Event in dict and on firebase | User |
+| Deletes Users from Event in dict and on firebase |  |
 | Takes count of current attendees | |
 
 
@@ -75,7 +75,7 @@
 | Holds permission levels | |
 | Keeps track of a user's events(organizer, admin) | Event |
 | Stores a token for identification | Token |
-| Update user's profile(attendee) | |
+| Update user's profile(attendee) |Profile |
 | Receive push notifications with important updates from the event organizers(attendee) | Alert | 
 | View event details(attendee, admin) | Event |
 | Signs in a user who has scanned QrCode(attendee) | QrCode, EventList, Event |
@@ -98,4 +98,4 @@
 | ------------- | ------------- |
 | Store attendees' information| User |
 | Upload/Delete profile picture | |
-| Generate profile picture from profile name | Profile, User |
+| Generate profile picture from profile name | User |
