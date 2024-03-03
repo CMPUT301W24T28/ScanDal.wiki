@@ -21,6 +21,7 @@
 # Project Part 3
 * [Object-Oriented Design(UML)](https://github.com/CMPUT301W24T28/ScanDal/wiki/Object%E2%80%90Oriented-Design(UML))
 * [Product Backlog](https://github.com/orgs/CMPUT301W24T28/projects/3)
-* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T28/ScanDal/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+* [User Interface Mockups](https://github.com/CMPUT301W24T28/ScanDal/wiki/User-Interface-Mockups)
+* [Storyboard Sequences](https://github.com/CMPUT301W24T28/ScanDal/wiki/Storyboard-Sequences)
 * [Sprint Planning and Reviews](https://github.com/CMPUT301W24T28/ScanDal/wiki/Sprint-Planning-and-Reviews)
 * [Tool Use](https://github.com/CMPUT301W24T28/ScanDal/wiki/Tool-use)
