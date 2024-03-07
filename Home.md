@@ -19,6 +19,7 @@
 * [Risk level and Story points](https://github.com/CMPUT301W24T28/ScanDal/wiki/Risk-level-and-Story-point)
 
 # Project Part 3
+* [Code Documentation(JavaDoc)](https://github.com/CMPUT301W24T28/ScanDal/wiki/Code-Documentation(JavaDoc))
 * [Object-Oriented Design(UML)](https://github.com/CMPUT301W24T28/ScanDal/wiki/Object%E2%80%90Oriented-Design(UML))
 * [Product Backlog](https://github.com/orgs/CMPUT301W24T28/projects/3)
 * [User Interface Mockups](https://github.com/CMPUT301W24T28/ScanDal/wiki/User-Interface-Mockups)
