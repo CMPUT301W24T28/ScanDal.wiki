@@ -99,3 +99,90 @@
 | Store attendees' information| User |
 | Upload/Delete profile picture | |
 | Generate profile picture from profile name | User |
+
+# AdminActivity
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Manage the administrative interface |  |
+| Initialize buttons for managing profiles, events, and images | | 
+| Handle navigation to different activities  | AdminEventActivity, HomeActivity, AdminProfileActivity,  |
+
+# AdminEventActivity
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Manage the display events in the admin interface | |
+| Load events from the Firestore database | |
+| Handle navigation back to the admin interface | AdminActivity |
+| Delete events from the Firestore database | |
+
+# AdminProfileActivity
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Manage the display of profiles from Firestore database in the admin interface | |
+| Handle navigation back to the admin interface | AdminActivity |
+| Delete profiles from the Firestore database | |
+
+# AttendeeActivity
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Manage the interface for attendees' events | |
+| Handle navigation back to the main interface | HomeActivity |
+
+# BrowseEventActivity 
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Manage the interface for browsing events | |
+| Display event info on when event is clicked | Event |
+| Load events from the Firestore database and display them | |
+| Handle navigation back to the home page | HomeActivity | |
+
+# EventActivity
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Manage the creation of new events, including event details and poster image | NewEventActivity |
+| Save event details to Firebase Firestore | |
+| Set up listeners for various button actions within the activity | |
+
+# HomeActivity
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Manage the user interface for the home screen | |
+| Determine the type of user(organizer, attendee, admin) based on user input | |
+| Launch different activities based on user actions | SettingsAndOrganiserActivity, BrowseEventActivity, AttendeeEventActivity, AdminActivity, Profile |
+| Initialize QRCode scanner based on user action | QRCodeScanner |
+
+# MainActivity
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Serve as the main activity for the ScanDal application | |
+| Handle the initialization of ScanDal | |
+| Provide a button to navigate to the home page | HomeActivity |
+
+# NewEventActivity
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Display the check-in and promo QR codes for a newly created event | |
+| Provide functionality to save the check-in and promo codes | |
+| Create QRCodes for event sign in and event promotion | QRCode |
+| Create new Event object | |
+
+# OrganisorActivity
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Display the organizer's homepage | |
+| Provide buttons to create new events and view existing events | |
+| Handle navigation between the organizer's homepage, event creation, and event viewing | HomeActivity, NewEventActivity, EventActivity |
+
+# OrganisorEventActivity
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Display the organizer's events page | |
+| Provide a button to navigate back to the organizer's homepage | OrganisorActivity |
+| Load and display the list of events managed by the organizer from the Firestore database | |
+
+# SettingsAndOrganiserActivity
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Display the settings and organizer page | |
+| Handle navigation to organizer page and home page | HomeActivity, OrganisorActivity |
+
