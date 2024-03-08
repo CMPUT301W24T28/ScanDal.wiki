@@ -12,7 +12,8 @@ Sharon
 * US 02.02.01 As an attendee, I want to upload a profile picture for a more personalized experience.   
 * US 02.02.02 As an attendee, I want to remove profile pictures if need be.  
 * US 01.04.01 As an organizer, I want to upload an event poster to provide visual information to attendees.  
-* US 02.04.01 As an attendee, I want to view event details   
+* US 02.04.01 As an attendee, I want to view event details
+* [New for Part 3] US 02.08.01 As an attendee, I want to browse event posters/event details of other events.    
 
 Rocky
 * XML layout
@@ -34,5 +35,4 @@ Pratham&Dhruvil
 * US 04.04.01 As an administrator, I want to be able to browse events.  
 * US 04.05.01 As an administrator, I want to be able to browse profiles.  
 * US 04.06.01 As an administrator, I want to be able to browse images.  
-* [New for Part 3] US 02.08.01 As an attendee, I want to browse event posters/event details of other events. 
 * Firebase 
