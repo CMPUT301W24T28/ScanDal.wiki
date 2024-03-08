@@ -1,9 +1,9 @@
 # Task Assignment(Feb 29-March 5)
-* Sharon: Revamp CRC cards, Profile, MainActivity
+* Sharon: Update Backlog, Profile, MainActivity
 * Ethan: Revamp CRC cards, MainActivity, Tokens
 * Rocky: Updating storyboards, Event, EventList, XML layout
 * Dhruvil:User, AttendeeDict, Firebase
-* Pratham: Update backlogs, User, AttendeeDict, Firebase
+* Pratham: Update mockups, User, AttendeeDict, Firebase
 * Harrison: QRCode, XML layout
 
 # Task Assignment(March 6-8)
