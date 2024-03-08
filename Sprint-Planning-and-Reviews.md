@@ -20,7 +20,8 @@ Rocky
 Harrison
 * US 01.01.01 As an organizer, I want to create a new event and generate a unique QR code for attendee check-ins.  
 * US 01.07.01 As an organizer, I want to create a new event and generate a unique promotion QR code that links to the event description and event poster in the app.  
-* US 02.01.01 As an attendee, I want to quickly check into an event by scanning the provided QR code.  
+* US 02.01.01 As an attendee, I want to quickly check into an event by scanning the provided QR code. 
+QR Code in general. 
  
 Ethan  
 * US 02.06.01 As an attendee, I do not want to login to the app. No username, no password.   
