@@ -1,0 +1,1 @@
+[Updated Figma board desgin](https://www.figma.com/file/ynCO1oQLNKrDLSaHaDpgFK/Untitled?type=design&node-id=0-1&mode=design&t=wc2WJRtnmejrg92t-0)
