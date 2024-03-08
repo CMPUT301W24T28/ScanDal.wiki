@@ -7,14 +7,6 @@
 | Scan QRCode and return the processed QrCode  |  |
 | Ask permission to access the camera | |
 
-
-# Token
-| Responsibility | Collaborators |
-| ------------- | ------------- |
-| Generate random serial code | |
-| Check if token file already exists on device | |
-| Create token file on device | |
-
 # Event
 | Responsibility | Collaborators |
 | ------------- | ------------- |
@@ -45,20 +37,12 @@
 | Delete event from firebase | Event |
 | Display details of all events for user | |
 
-# UserList
-| Responsibility | Collaborators |
-| ------------- | ------------- |
-| Keep database of Users |  |
-| Add new users to firebase | User |
-| Delete User from firebase | User |
-| Displays all users| |
-
 # AttendeeDict
 | Responsibility | Collaborators |
 | ------------- | ------------- |
-| Keeps a dict of attendees who are signed into event |User(Attendee) |
-| Increments how many times a User has signed into an event | |
-| Adds Users who have signed into event for the first time onto firebase and dictionary | |
+| Keeps a dict of attendees who are signed into event | User(Attendee) |
+| Increments how many times a User has signed into an event | User(Attendee) |
+| Adds Users who have signed into event for the first time onto firebase and dictionary | User(Attendee) |
 | Deletes Users from Event in dict and on firebase |  |
 | Takes count of current attendees | |
 
