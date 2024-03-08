@@ -1,2 +1,2 @@
 [UML](https://drive.google.com/file/d/1gJLvqriBTcLlha31PcFpQs10h4xXofSf/view)
-![uml](https://github.com/CMPUT301W24T28/ScanDal/assets/94323752/8d71f628-1f9b-4a87-830a-f94e32ca9224)
+![project_part3_uml](https://github.com/CMPUT301W24T28/ScanDal/assets/122840005/731d1fb1-46c6-44a9-bd34-ed19caea9e8c)
