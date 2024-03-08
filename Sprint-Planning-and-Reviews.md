@@ -23,8 +23,13 @@ US 02.06.01 As an attendee, I do not want to login to the app. No username, no p
 [New for Part 3] US 02.09.01 As an attendee, I want to know what events I signed up for currently and in and in the future  
 
 US 04.01.01 As an administrator, I want to be able to remove events.
+
 US 04.02.01 As an administrator, I want to be able to remove profiles.
+
 US 04.03.01 As an administrator, I want to be able to remove images.
+
 US 04.04.01 As an administrator, I want to be able to browse events.
+
 US 04.05.01 As an administrator, I want to be able to browse profiles.
+
 US 04.06.01 As an administrator, I want to be able to browse images.
