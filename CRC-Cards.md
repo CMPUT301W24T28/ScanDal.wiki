@@ -170,3 +170,7 @@
 | Display the settings and organizer page | |
 | Handle navigation to organizer page and home page | HomeActivity, OrganisorActivity |
 
+# CustomImageAdapter
+| Manage the adaptation of Bitmap images into list items | |
+| Set the correct Bitmap image to each ImageView in the list item | |
+
