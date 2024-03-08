@@ -22,8 +22,7 @@ US 02.04.01 As an attendee, I want to view event details
 US 02.01.01 As an attendee, I want to quickly check into an event by scanning the provided QR code.   
 Ethan  
 * US 02.06.01 As an attendee, I do not want to login to the app. No username, no password.   
- 
-[New for Part 3] US 02.08.01 As an attendee, I want to browse event posters/event details of other events.   
+
 [New for Part 3] US 02.09.01 As an attendee, I want to know what events I signed up for currently and in and in the future  
 Pratham&Dhruvil  
 * US 04.01.01 As an administrator, I want to be able to remove events.  
