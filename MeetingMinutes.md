@@ -174,3 +174,13 @@ Harrison:
 * XML layout
 
 
+2024-03-12  
+Attendance: Rocky, Ethan, Dhruvil, Harrison, Pratham, Sharron  
+* We must merge only into main, and push much more often.  
+* Be wary of auto-merge on github.
+* Let's Focus on evenly distributing the workload this time.
+* Make sure you close your own issues.
+* Everybody is busy so we will make sprints on Friday, but Dhruvil may work on it earlier.
+
+
+
