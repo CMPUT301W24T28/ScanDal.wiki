@@ -174,13 +174,29 @@ Harrison:
 * XML layout
 
 
-2024-03-12  
+12-03-2024 
 Attendance: Rocky, Ethan, Dhruvil, Harrison, Pratham, Sharron  
 * We must merge only into main, and push much more often.  
 * Be wary of auto-merge on github.
 * Let's Focus on evenly distributing the workload this time.
 * Make sure you close your own issues.
-* Everybody is busy so we will make sprints on Friday, but Dhruvil may work on it earlier.
+* Everybody is busy so we will make sprints on Friday, but Dhruvil may work on it earlier.  
+
+14-03-2024  
+Attendance: Everybody  
+Today we demoed for the ta. Feedback:  
+* Don't make every field of the edit profile activity mandatory
+* Don't make the edit profile page a necessary step of app.
+* Add authentication for Admin page
+* User is stupid! Make separate fragment to display bullet points (date/location), instead of the entire event description.
+* Some buttons look too much like images
+* Generate Javadoc, fix javadoc comments
+* UML diagram is incorrect for Event, and missing classes
+* Make UML diagram pretty 
+* Sprint planning - report on whether tasks were successfully implemented or not. Set a deadline for each user story/task.  
+
+Lets make a sprint plan!
+
 
 
 
