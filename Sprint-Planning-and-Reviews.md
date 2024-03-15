@@ -40,26 +40,36 @@ Pratham&Dhruvil
 # Task Assignment (March 15th to 21st)  
 
 Ethan  
-* Generate Javadoc
-* Finish Javadoc Comments
-* Add see QRCode button on Event page
-* Add authentication for Admin page
+* Generate Javadoc (D0 by March 18th)
+* Finish Javadoc Comments (Do by March 18th)
+* Add see QRCode button on Event page (Do by March 21st)
+* Add authentication for Admin page (Do by March 21st)
 
 
-Sharron  
-* US 02.05.01 As an attendee, I want my profile picture to be deterministically generated from my profile name if I haven't uploaded an profile image yet.
+Sharron  (Do by March 18th)
+* US 02.05.01 As an attendee, I want my profile picture to be deterministically generated from my profile name if I haven't uploaded an profile image yet. 
 
-Harrison  
+Harrison  (Do by March 18th)
+* Make new profile picture visible instead of cat
+* US 01.01.02 As an organizer, I want the option to reuse an existing QR code for attendee check-ins.
 
 Pratham  
-* Add bullet point version of event description 
+* Add bullet point version of event description (Do by March 17th)
+* Implement Alerts
+* US 02.03.01 As an attendee, I want to receive push notifications with important updates from the event organizers.
+* US 01.03.01 As an organizer, I want to send notifications to all attendees through the app.
 
 Dhruvil
-* Make blank strings acceptable across app 
+* Make blank strings acceptable across app (Do by March 18th)
 * Implement Alerts
 * US 02.03.01 As an attendee, I want to receive push notifications with important updates from the event organizers.
 * US 01.03.01 As an organizer, I want to send notifications to all attendees through the app.
 
 
 Rocky  
+* Fix Uml
+* Add edit Event page
+* Add bullet point description of event XML
+* Change button symbols
+
 
