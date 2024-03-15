@@ -36,3 +36,30 @@ Pratham&Dhruvil
 * US 04.05.01 As an administrator, I want to be able to browse profiles.  
 * US 04.06.01 As an administrator, I want to be able to browse images.  
 * Firebase 
+
+# Task Assignment (March 15th to 21st)  
+
+Ethan  
+* Generate Javadoc
+* Finish Javadoc Comments
+* Add see QRCode button on Event page
+* Add authentication for Admin page
+
+
+Sharron  
+* US 02.05.01 As an attendee, I want my profile picture to be deterministically generated from my profile name if I haven't uploaded an profile image yet.
+
+Harrison  
+
+Pratham  
+* Add bullet point version of event description 
+
+Dhruvil
+* Make blank strings acceptable across app 
+* Implement Alerts
+* US 02.03.01 As an attendee, I want to receive push notifications with important updates from the event organizers.
+* US 01.03.01 As an organizer, I want to send notifications to all attendees through the app.
+
+
+Rocky  
+
