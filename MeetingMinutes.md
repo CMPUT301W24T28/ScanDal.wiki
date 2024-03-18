@@ -197,6 +197,8 @@ Today we demoed for the ta. Feedback:
 
 Lets make a sprint plan!
 
+28-03-2024  
+Attendance: Ethan, Dhruvil, Pratham, Harrison, Sharron, Rocky  
 
 
 
