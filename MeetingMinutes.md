@@ -199,6 +199,7 @@ Lets make a sprint plan!
 
 28-03-2024  
 Attendance: Ethan, Dhruvil, Pratham, Harrison, Sharron, Rocky  
+Added user story to sprint for Sharron. Everything is going good.
 
 
 
