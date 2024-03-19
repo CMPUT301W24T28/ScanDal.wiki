@@ -55,7 +55,7 @@ Harrison  (Do by March 18th)
 * US 01.01.02 As an organizer, I want the option to reuse an existing QR code for attendee check-ins. 
 
 Pratham  
-* Add bullet point version of event description (Do by March 17th)
+* Add bullet point version of event description (Do by March 17th)(Successfully implemented)
 * Implement Alerts
 * US 02.03.01 As an attendee, I want to receive push notifications with important updates from the event organizers.
 * US 01.03.01 As an organizer, I want to send notifications to all attendees through the app.
