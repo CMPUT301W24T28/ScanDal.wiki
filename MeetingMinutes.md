@@ -197,9 +197,17 @@ Today we demoed for the ta. Feedback:
 
 Lets make a sprint plan!
 
-28-03-2024  
+18-03-2024  
 Attendance: Ethan, Dhruvil, Pratham, Harrison, Sharron, Rocky  
 Added user story to sprint for Sharron. Everything is going good.
 
-
+21-03-2024  
+Attendance: Harrison, Ethan, Pratham, Sharron, Dhruvil  
+TA Advice:  
+* Fix settings button to make it look less like an image
+* Change color palette
+* Make buttons look less like images
+* For event description, make text boxes contain input instruction ie. "Event Title", "Day/Month/Year"
+* We are falling behind again. Utilize weekend for catch-up
+* Involve Rocky in the coding
 
