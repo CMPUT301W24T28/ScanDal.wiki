@@ -74,7 +74,7 @@ Rocky  (Successfully implemented)
 * Change button symbols
 
 
-Task Assignemnt 21st - 29th  
+#Task Assignemnt 21st - 29th  
 
 Rocky  
 * US 01.08.01 As an organizer, I want to see on a map where users are checking in from.  
