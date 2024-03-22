@@ -77,8 +77,8 @@ Rocky  (Successfully implemented)
 Task Assignemnt 21st - 29th  
 
 Rocky  
-* US 01.08.01 As an organizer, I want to see on a map where users are checking in from.
-* US 01.11.01 As an organizer, I want to OPTIONALLY limit the number of attendees that can sign up for an event.  
+* US 01.08.01 As an organizer, I want to see on a map where users are checking in from.  
+* US 03.02.01 As a user, I want the option to enable or disable geolocation tracking for event verification.  
 
 Sharron  
 * US 02.07.01 As an attendee, I want to sign up to attend an event from the event details (as in I promise to go).  
@@ -93,6 +93,7 @@ Dhruvil & Pratham
 Ethan  
 * US 01.05.01 As an organizer, I want to track real-time attendance and receive alerts for important milestones.  
 * US 01.09.01 As an organizer, I want to see how many times an attendee has checked into an event.  
+* US 01.11.01 As an organizer, I want to OPTIONALLY limit the number of attendees that can sign up for an event.  
 
 Harrison   
 * US 01.06.01 As an organizer, I want to share a generator QR code image to other apps so I can email or update other documents with the QR code.  
