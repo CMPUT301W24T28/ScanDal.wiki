@@ -1,6 +1,7 @@
 Welcome to the ScanDal MeetingMinutes!!
 
-01-02-2024 Attendance: Everyone
+# 01-02-2024  
+Attendance: Everyone
 
 mandatory participation for all labs.
 gitwiki to upload minute notes.
@@ -14,7 +15,8 @@ All group members will submit a name, and we will vote on what we think is best.
 Communication will be on discord server. TA has access, but muted us. 
 
 
-08-02-2024 Attendance: Sharron, Harrison, Dhruvil, Pratham, Ethan
+# 08-02-2024  
+Attendance: Sharron, Harrison, Dhruvil, Pratham, Ethan
 
 Look up github issues -- issues refer to a feature that must be implemented.
 Story points -- Time estimate on how long it may take to implement feature - In hours
@@ -29,7 +31,7 @@ Make a storyboard -- figma or draw.io is a good tool for it
 Ask questions about user stories on discussion board  
 We will cover Rocky's workload for project 2.
 
-Monday Meeting -- Discuss Project 2 13-02-2024
+# Monday Meeting -- Discuss Project 2 13-02-2024
 **We have decided to cover Rocky's work load for project 2. His name is omitted from this section, but he is definitely still in this group.
 Tickets are assigned as follows:
 
@@ -44,7 +46,8 @@ Sharon & Ethan
 
 
 
-15-02-2024 Attendance: Harrison, Dhruvil, Sharron, Ethan
+# 15-02-2024  
+Attendance: Harrison, Dhruvil, Sharron, Ethan
 
 We presented our work for Project 2 and TA suggested following changes:
 
@@ -71,7 +74,8 @@ Define risk levels
 
 
 
-16-02-2024 Attendance: Everyone  
+# 16-02-2024  
+Attendance: Everyone  
 Made final changes before Project 2 Deadline  
 
 Contributors: 
@@ -85,7 +89,7 @@ Contributors:
 Workload was divided evenly, and everybody did as they said. Great success!!  
 
 
-22/02/2024 
+# 22-02-2024 
 
 Attendance: Rocky, Ethan, Harrison, Sharron, Dhruvil 
 
@@ -113,7 +117,7 @@ Aim to finish by Saturday, Feb 24th.
 4. Make sprint and assign issues to members based off user stories.  
 
 
-29-02-2024  
+# 29-02-2024  
 Attendance: Rocky, Harrison, Dhruvil, Pratham, Sharron, Ethan
 
 TA Advice:  
@@ -174,7 +178,7 @@ Harrison:
 * XML layout
 
 
-12-03-2024 
+# 12-03-2024 
 Attendance: Rocky, Ethan, Dhruvil, Harrison, Pratham, Sharron  
 * We must merge only into main, and push much more often.  
 * Be wary of auto-merge on github.
@@ -182,7 +186,7 @@ Attendance: Rocky, Ethan, Dhruvil, Harrison, Pratham, Sharron
 * Make sure you close your own issues.
 * Everybody is busy so we will make sprints on Friday, but Dhruvil may work on it earlier.  
 
-14-03-2024  
+# 14-03-2024  
 Attendance: Everybody  
 Today we demoed for the ta. Feedback:  
 * Don't make every field of the edit profile activity mandatory
@@ -197,11 +201,11 @@ Today we demoed for the ta. Feedback:
 
 Lets make a sprint plan!
 
-18-03-2024  
+# 18-03-2024  
 Attendance: Ethan, Dhruvil, Pratham, Harrison, Sharron, Rocky  
 Added user story to sprint for Sharron. Everything is going good.
 
-21-03-2024  
+# 21-03-2024  
 Attendance: Harrison, Ethan, Pratham, Sharron, Dhruvil  
 TA Advice:  
 * Fix settings button to make it look less like an image
