@@ -74,3 +74,26 @@ Rocky  (Successfully implemented)
 * Change button symbols
 
 
+Task Assignemnt 21st - 29th  
+
+Rocky  
+* US 01.08.01 As an organizer, I want to see on a map where users are checking in from.
+* US 01.11.01 As an organizer, I want to OPTIONALLY limit the number of attendees that can sign up for an event.  
+
+Sharron  
+* US 02.07.01 As an attendee, I want to sign up to attend an event from the event details (as in I promise to go).  
+* US 02.09.01 As an attendee, I want to know what events I signed up for currently and in and in the future.  
+* US 01.10.01 As an organizer, I want to see who is signed up to attend my event.  
+
+Dhruvil & Pratham
+* US 01.03.01 As an organizer, I want to send notifications to all attendees through the app.  
+* US 01.02.01 As an organizer, I want to view the list of attendees who have checked in to my event.  
+* US 02.03.01 As an attendee, I want to receive push notifications with important updates from the event organizers.  
+
+Ethan  
+* US 01.05.01 As an organizer, I want to track real-time attendance and receive alerts for important milestones.  
+* US 01.09.01 As an organizer, I want to see how many times an attendee has checked into an event.  
+
+Harrison   
+* US 01.06.01 As an organizer, I want to share a generator QR code image to other apps so I can email or update other documents with the QR code.  
+* US 01.01.02 As an organizer, I want the option to reuse an existing QR code for attendee check-ins.  
