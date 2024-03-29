@@ -215,3 +215,8 @@ TA Advice:
 * We are falling behind again. Utilize weekend for catch-up
 * Involve Rocky in the coding
 
+
+# 2024-03-28  
+Attendance: Harrison, Ethan, Pratham, Sharron, Drhuvil, Rocky  
+TA Advice:  
+* Watch tutorials on github  
