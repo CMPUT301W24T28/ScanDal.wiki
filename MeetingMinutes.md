@@ -220,3 +220,11 @@ TA Advice:
 Attendance: Harrison, Ethan, Pratham, Sharron, Drhuvil, Rocky  
 TA Advice:  
 * Watch tutorials on github  
+
+# 2024-04-04  
+Attendance: Everyone
+TA Advice:  
+* Present next week - Reserve first row for profs. Goes from 5 - 8, must be present for the whole thing. We have 4 minutes, time is strict. Have to run through every functionality of the app. Every group member must speak. We don't have to show any backend. Once you enter you can not leave. We will be asked 3 questions; one from TA, prof, student. Practice on the laptop you're gonna use.  
+* We should pre build events and profiles for demos. 
+* We get marked for EVERYTHING
+* Make unit tests folder
