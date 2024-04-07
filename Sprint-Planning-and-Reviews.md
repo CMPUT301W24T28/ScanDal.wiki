@@ -78,15 +78,15 @@ Rocky  (Successfully implemented)
 
 Rocky  
 * US 01.08.01 As an organizer, I want to see on a map where users are checking in from.  
-* US 03.02.01 As a user, I want the option to enable or disable geolocation tracking for event verification.  
+* US 03.02.01 As a user, I want the option to enable or disable geolocation tracking for event verification.  Successfully Implemented  
 
-Sharron  
-* US 02.07.01 As an attendee, I want to sign up to attend an event from the event details (as in I promise to go).  
-* US 02.09.01 As an attendee, I want to know what events I signed up for currently and in and in the future.  
-* US 01.10.01 As an organizer, I want to see who is signed up to attend my event.  
+Sharon  
+* US 02.07.01 As an attendee, I want to sign up to attend an event from the event details (as in I promise to go).  Successfully Implemented  
+* US 02.09.01 As an attendee, I want to know what events I signed up for currently and in and in the future.  Successfully Implemented  
+* US 01.10.01 As an organizer, I want to see who is signed up to attend my event.  Half Implemented  
 
 Dhruvil & Pratham
-* US 01.03.01 As an organizer, I want to send notifications to all attendees through the app.  
+* US 01.03.01 As an organizer, I want to send notifications to all attendees through the app.  Successfully Implemented  
 * US 01.02.01 As an organizer, I want to view the list of attendees who have checked in to my event.  
 * US 02.03.01 As an attendee, I want to receive push notifications with important updates from the event organizers.  
 
@@ -97,4 +97,25 @@ Ethan
 
 Harrison   
 * US 01.06.01 As an organizer, I want to share a generator QR code image to other apps so I can email or update other documents with the QR code.  
-* US 01.01.02 As an organizer, I want the option to reuse an existing QR code for attendee check-ins.  
+* US 01.01.02 As an organizer, I want the option to reuse an existing QR code for attendee check-ins.  Successfully Implemented  
+
+# Task Assignment March 30th - April 8th
+
+Rocky  
+* US 01.08.01 As an organizer, I want to see on a map where users are checking in from.  Successfully Implemented
+
+Sharon  
+* US 01.10.01 As an organizer, I want to see who is signed up to attend my event.  Successfully Implemented   
+
+Dhruvil & Pratham
+* US 01.03.01 As an organizer, I want to send notifications to all attendees through the app.  Successfully Implemented  
+* US 01.02.01 As an organizer, I want to view the list of attendees who have checked in to my event.  Successfully Implemented  
+* US 02.03.01 As an attendee, I want to receive push notifications with important updates from the event organizers.  Successfully Implemented  
+
+Ethan  
+* US 01.05.01 As an organizer, I want to track real-time attendance and receive alerts for important milestones.  Successfully Implemented  
+* US 01.09.01 As an organizer, I want to see how many times an attendee has checked into an event.  Successfully Implemented  
+* US 01.11.01 As an organizer, I want to OPTIONALLY limit the number of attendees that can sign up for an event.  Successfully Implemented  
+
+Harrison   
+* US 01.06.01 As an organizer, I want to share a generator QR code image to other apps so I can email or update other documents with the QR code.  Successfully Implemented
