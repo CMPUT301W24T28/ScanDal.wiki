@@ -50,8 +50,13 @@
 # Alert
 | Responsibility | Collaborators |
 | ------------- | ------------- |
-| Notify the organizer of milestones for their event | User(organizer) |
+| Get and set alert message | User(organizer) |
+
+# AttendeeAnnouncements
+| Responsibility | Collaborators |
+| ------------- | ------------- |
 | Notify the attendees of alerts from their event organizer| User(attendee), AttendeeList |
+| Retrieves and displays announcements for event from firebase | |
 
 # User
 | Responsibility | Collaborators |
@@ -106,11 +111,12 @@
 | Handle navigation back to the admin interface | AdminActivity |
 | Delete profiles from the Firestore database | |
 
-# AttendeeActivity
+# AttendeeEventActivity
 | Responsibility | Collaborators |
 | ------------- | ------------- |
 | Manage the interface for attendees' events | |
 | Handle navigation back to the main interface | HomeActivity |
+| Load events from firebase | |
 
 # BrowseEventActivity 
 | Responsibility | Collaborators |
@@ -126,6 +132,14 @@
 | Manage the creation of new events, including event details and poster image | NewEventActivity |
 | Save event details to Firebase Firestore | |
 | Set up listeners for various button actions within the activity | |
+
+# EventDetailsActivity
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Display an event's details | Event |
+| Show QR code for the event if see_QR button is clicked |NewEventActivity |
+| Sign an attendee up and increment the count of attendee if signUP button is clicked | User(Attendee) |
+| Notify the organizer of milestones for their event | User(organizer) |
 
 # HomeActivity
 | Responsibility | Collaborators |
@@ -176,3 +190,8 @@
 | Manage the adaptation of Bitmap images into list items | |
 | Set the correct Bitmap image to each ImageView in the list item | |
 
+# ConfirmationPage  
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Search for events based on PromoQRCode from firebase | |
+| Check user into the event if they press confirm |User|
