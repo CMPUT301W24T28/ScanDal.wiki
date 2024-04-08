@@ -4,3 +4,6 @@
 # Part 3 StoryBoard  
 [Figma Board](https://www.figma.com/file/ynCO1oQLNKrDLSaHaDpgFK/Untitled?type=design&node-id=0-1&mode=design&t=3J9CcdgPyFk9cCMT-0)  
 ![image](https://github.com/CMPUT301W24T28/ScanDal/assets/122840005/652dba3a-673d-465f-9183-32109ecea968)
+# Part 4 StoryBoard  
+[Figma Board](https://www.figma.com/file/ynCO1oQLNKrDLSaHaDpgFK/Untitled?type=design&node-id=0-1&mode=design&t=3J9CcdgPyFk9cCMT-0)  
+![image](https://github.com/CMPUT301W24T28/ScanDal/assets/94323752/3ee01f0d-b56b-4c3b-847f-297961a6f552)
