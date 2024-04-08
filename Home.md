@@ -35,3 +35,4 @@
 * [Storyboard Sequences](https://github.com/CMPUT301W24T28/ScanDal/wiki/Storyboard-Sequences)
 * [Sprint Planning and Reviews](https://github.com/CMPUT301W24T28/ScanDal/wiki/Sprint-Planning-and-Reviews)
 * [Tool Use](https://github.com/CMPUT301W24T28/ScanDal/wiki/Tool-use)
+* [JavaDocs](https://github.com/CMPUT301W24T28/ScanDal/tree/main/doc/JavaDocs)
