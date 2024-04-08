@@ -6,3 +6,4 @@
 ![Part 3 Mockup](https://github.com/CMPUT301W24T28/ScanDal/assets/94323752/f2cdc11d-b94b-443f-aaed-3125784ad3e9)
 # Part 4 Mockup 
 [Figma Board](https://www.figma.com/file/fgILi6Myr4upUldDsFFNP3/Mockup-4?type=design&node-id=0-1&mode=design&t=CJy6PcIEXozawYSD-0)
+![Mockup 4](https://github.com/CMPUT301W24T28/ScanDal/assets/94323752/d12b5914-2786-4e2d-829a-ad0f78d62c4a)
