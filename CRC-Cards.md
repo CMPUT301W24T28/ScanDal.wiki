@@ -141,6 +141,12 @@
 | Sign an attendee up and increment the count of attendee if signUP button is clicked | User(Attendee) |
 | Notify the organizer of milestones for their event | User(organizer) |
 
+# EventPage
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Displaying details of an event based on QR code | Event |
+| Sign an attendee up and increment the count of attendee if signUP button is clicked | User(Attendee) |
+
 # HomeActivity
 | Responsibility | Collaborators |
 | ------------- | ------------- |
@@ -155,6 +161,7 @@
 | Serve as the main activity for the ScanDal application | |
 | Handle the initialization of ScanDal | |
 | Provide a button to navigate to the home page | HomeActivity |
+| Checks if user is new, and starts service to create profile if they are | Profile |
 
 # NewEventActivity
 | Responsibility | Collaborators |
@@ -163,6 +170,8 @@
 | Provide functionality to save the check-in and promo codes | |
 | Create QRCodes for event sign in and event promotion | QRCode |
 | Create new Event object | |
+| Save event's info to firebase ||
+| Allow organizer to share their check in and promo qr codes | QRCode |
 
 # OrganisorActivity
 | Responsibility | Collaborators |
@@ -184,6 +193,11 @@
 | Display the settings and organizer page | |
 | Handle navigation to organizer page and home page | HomeActivity, OrganisorActivity |
 
+# MilestoneActivity
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Load milestones from firebase ||
+
 # CustomImageAdapter
 | Responsibility | Collaborators |
 | ------------- | ------------- |
@@ -195,3 +209,19 @@
 | ------------- | ------------- |
 | Search for events based on PromoQRCode from firebase | |
 | Check user into the event if they press confirm |User|
+
+# FcmNotificationsSender
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Send notification through firebase |User(organizer) |
+
+# MyFireBaseMessagingService
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Send notification through firebase |User(organizer) |
+
+# NewUserService
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Create default profile for new user |User, Profile |
+
