@@ -217,11 +217,17 @@
 | Allow organizer to write the message title and description they want to send | User(organizer) |
 | Send the notification to attendee | FcmNotificationsSender |
 
-# CustomImageAdapter
+# CustomArrayAdapter
 | Responsibility | Collaborators |
 | ------------- | ------------- |
 | Manage the adaptation of Bitmap images into list items | |
 | Set the correct Bitmap image to each ImageView in the list item | |
+
+# CustomImageAdapter
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Manage the adaptation of strings into list items | |
+| Set the correct string to each TextView in the list item | |
 
 # ConfirmationPage  
 | Responsibility | Collaborators |
@@ -255,10 +261,22 @@
 | Display the google map view page | |
 | Display a map of users | |
 
-# AttendeeDict
+# OrganizerListCheckedInActivity
 | Responsibility | Collaborators |
 | ------------- | ------------- |
-| Storing a dictionary of attendees of an event | |
-| Adds user to dictionary on first sign in | |
-| Stores the current number of attendees | |
-| Stores the number of time a user has signed into an event | |
+| Display a list of user who checked in an event |User(Attendee) |
+| Retrieves and displays users checked in for the specified event from firebase | |
+| Provide button for viewing location of user |MapActivity |
+
+# OrganizerListSignedUpActivity
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Display a list of user who signed up for an event |User(Attendee) |
+| Retrieves and displays users signed up for the specified event from firebase | |
+| Provide button for viewing location of user |MapActivity |
+
+# OrganizerViewEventActivity
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Display details of an organizer's event |User(organizer) |
+| Provide buttons to see milestone, send notification, view signed up and checked in attendees | MilestoneActivity, OrganiserNotificationActivity, OrganizerListSignedUpActivity, OrganizerListCheckedInActivity |
