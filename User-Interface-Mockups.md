@@ -4,3 +4,5 @@
 # Part 3 Mockup 
 [Figma Board](https://www.figma.com/file/bsyxBchKTj7cbyWxtvKqKP/Part-3-Mockup?type=design&node-id=0-1&mode=design&t=vvjTjvk61XdUvRJt-0)
 ![Part 3 Mockup](https://github.com/CMPUT301W24T28/ScanDal/assets/94323752/f2cdc11d-b94b-443f-aaed-3125784ad3e9)
+# Part 4 Mockup 
+[Figma Board](https://www.figma.com/file/bsyxBchKTj7cbyWxtvKqKP/Part-3-Mockup?type=design&node-id=0-1&mode=design&t=vvjTjvk61XdUvRJt-0)
