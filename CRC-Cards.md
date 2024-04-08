@@ -115,6 +115,13 @@
 | Handle navigation back to the admin interface | AdminActivity |
 | Delete profiles from the Firestore database | |
 
+# AdminImageActivity
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Manage the display of images from Firestore database in the admin interface | |
+| Handle navigation back to the admin interface | AdminActivity |
+| Delete images from the Firestore database | |
+
 # AttendeeEventActivity
 | Responsibility | Collaborators |
 | ------------- | ------------- |
@@ -189,7 +196,7 @@
 | Responsibility | Collaborators |
 | ------------- | ------------- |
 | Display the settings and organizer page | |
-| Handle navigation to organizer page and home page | HomeActivity, OrganisorActivity |
+| Handle navigation to organizer page | OrganisorActivity |
 | Allow user to pick geotracking for event verification | User(attendee) |
 
 # SignedUpEventDetailsActivity
@@ -197,7 +204,7 @@
 | ------------- | ------------- |
 | Manage the viewing of the details for the events an attendee signed up | User(attendee) |
 | Provide button for attendee to view the notification of the event |AttendeeAnnouncements |
-| Provide button for checking user out | |
+| Provide button for signing user out | |
 
 # MilestoneActivity
 | Responsibility | Collaborators |
@@ -241,3 +248,17 @@
 | Responsibility | Collaborators |
 | ------------- | ------------- |
 | Create and display a map of users | |
+
+# MapActivity
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Display the google map view page | |
+| Display a map of users | |
+
+# AttendeeDict
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Storing a dictionary of attendees of an event | |
+| Adds user to dictionary on first sign in | |
+| Stores the current number of attendees | |
+| Stores the number of time a user has signed into an event | |
