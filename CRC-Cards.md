@@ -81,13 +81,17 @@
 | Keep track of the events an attendee signed up for currently and in the future | Event |
 | Set the number of attendees that can sign up for an event (organizer) | Event |
 
-
 # Profile
 | Responsibility | Collaborators |
 | ------------- | ------------- |
-| Store attendees' information| User |
-| Upload/Delete profile picture | |
-| Generate profile picture from profile name | User |
+| Store user's information| User |
+
+# ProfileActivity
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Allow user to update their personal information | Profile |
+| Upload/Delete profile picture | User,Profile|
+| Generate profile picture from profile name | User,Profile |
 
 # AdminActivity
 | Responsibility | Collaborators |
@@ -141,12 +145,6 @@
 | Sign an attendee up and increment the count of attendee if signUP button is clicked | User(Attendee) |
 | Notify the organizer of milestones for their event | User(organizer) |
 
-# EventPage
-| Responsibility | Collaborators |
-| ------------- | ------------- |
-| Displaying details of an event based on QR code | Event |
-| Sign an attendee up and increment the count of attendee if signUP button is clicked | User(Attendee) |
-
 # HomeActivity
 | Responsibility | Collaborators |
 | ------------- | ------------- |
@@ -169,7 +167,7 @@
 | Display the check-in and promo QR codes for a newly created event | |
 | Provide functionality to save the check-in and promo codes | |
 | Create QRCodes for event sign in and event promotion | QRCode |
-| Create new Event object | |
+| Create new Event object | Event |
 | Save event's info to firebase ||
 | Allow organizer to share their check in and promo qr codes | QRCode |
 
@@ -177,7 +175,7 @@
 | Responsibility | Collaborators |
 | ------------- | ------------- |
 | Display the organizer's homepage | |
-| Provide buttons to create new events and view existing events | |
+| Provide buttons to create new events, view existing events and send notification | EventActivity, OrganiserNotificationActivity, OrganizerEventActivity|
 | Handle navigation between the organizer's homepage, event creation, and event viewing | HomeActivity, NewEventActivity, EventActivity |
 
 # OrganisorEventActivity
@@ -192,11 +190,25 @@
 | ------------- | ------------- |
 | Display the settings and organizer page | |
 | Handle navigation to organizer page and home page | HomeActivity, OrganisorActivity |
+| Allow user to pick geotracking for event verification | User(attendee) |
+
+# SignedUpEventDetailsActivity
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Manage the viewing of the details for the events an attendee signed up | User(attendee) |
+| Provide button for attendee to view the notification of the event |AttendeeAnnouncements |
+| Provide button for checking user out | |
 
 # MilestoneActivity
 | Responsibility | Collaborators |
 | ------------- | ------------- |
 | Load milestones from firebase ||
+
+# OrganiserNotificationActivity
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Allow organizer to write the message title and description they want to send | User(organizer) |
+| Send the notification to attendee | FcmNotificationsSender |
 
 # CustomImageAdapter
 | Responsibility | Collaborators |
@@ -225,3 +237,7 @@
 | ------------- | ------------- |
 | Create default profile for new user |User, Profile |
 
+# UserMap
+| Responsibility | Collaborators |
+| ------------- | ------------- |
+| Create and display a map of users | |
