@@ -228,3 +228,8 @@ TA Advice:
 * We should pre build events and profiles for demos. 
 * We get marked for EVERYTHING
 * Make unit tests folder
+# 2024-04-10  
+Attendance: Everyone
+TA Advice:  
+* Order of presentation: 
+make profile then organizer creates event then sign in to a pre-made event through the browse events page and hit the see qr code button to show the page and checkin using a custom qr code, then see the organizer perspective on the organizers event page then see the attendees location, then demo announcements on the organizers event page. Then check the announcements from the attendees perspective then demonstrate deleting the event created initially.
